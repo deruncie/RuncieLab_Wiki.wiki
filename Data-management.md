@@ -23,9 +23,12 @@ Issues:
 ### Backups
     - Crashplan
     - personal TimeMachine or alternative
+        - not required if using Crashplan and github
+    - lab Drobo - not on the network
     - Cloud repositories:
          - NCBI GEO / SRA
          - CyVerse
+    - Scripts / code: on Github
 ### Lab notebooks
     - Appropriate types
     - what to record
