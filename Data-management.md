@@ -1,4 +1,4 @@
-[[Home|Home]] [[Computation|Computation]]
+[[Home|Home]] [[Computation]]
 
 ***
 
