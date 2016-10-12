@@ -5,24 +5,24 @@
 
 Issues:
 
-* Raw data:
+### Raw data:
     - what to archive?
     - where to archive?
-* Intermediate files:
+### Intermediate files:
     - what to keep?
     - where to keep?
-* Scripts:
+### Scripts:
     - what to keep?
     - where to keep?
     - Github
     - coding practices
     - R notebooks
-* Backups
+### Backups
     - Crashplan
     - personal TimeMachine or alternative
     - Cloud repositories:
          - NCBI GEO / SRA
          - CyVerse
-* Lab notebooks
+### Lab notebooks
     - Appropriate types
     - what to record
