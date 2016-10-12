@@ -9,7 +9,8 @@ Place for general wet and dry lab protocols.
 ### [[Wet lab]]
 * Protocols
 * Safety
+
 ### Purchasing
 * [Quartzy](www.quartzy.com)
-* [Plant Sciences purchasing]()
+* [Plant Sciences purchasing](http://ops.plantsciences.ucdavis.edu/secure/home.aspx)
 * [UCDbuy](ucdbuy.ucdavis.edu)
