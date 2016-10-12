@@ -2,6 +2,9 @@
 
 ***
 
+[Paper 1](0908.0411.pdf)
+
+[Paper 2](DataONE_BP_Primer_020212.pdf)
 
 Issues:
 
