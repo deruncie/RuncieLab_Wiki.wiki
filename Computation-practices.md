@@ -1,3 +1,8 @@
+[[Home|Home]]
+
+***
+
+
 General lab computation practices
 
 * Using Farm
