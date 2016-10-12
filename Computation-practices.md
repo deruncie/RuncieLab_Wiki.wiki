@@ -11,7 +11,7 @@ General lab computation practices
 
 ## [[Data management]]
 * Data
-* Scripts and code
+* [[Scripts and code]]
     - [Best Practices for Scientific Computing](http://journals.plos.org/plosbiology/article?id=10.1371/journal.pbio.1001745)
     - [A Quick Guide to Organizing Computational Biology Projects](http://journals.plos.org/ploscompbiol/article?id=10.1371/journal.pcbi.1000424)
     - [R Style guide](https://google.github.io/styleguide/Rguide.xml)
